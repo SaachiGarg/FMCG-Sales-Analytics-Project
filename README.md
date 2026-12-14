@@ -134,7 +134,8 @@ Python 3.12 · pandas · numpy · statsmodels · LightGBM · scikit-learn · mat
 
 ## Author
 
-Anusha Anil Singh — [GitHub](https://github.com/anushaanilsingh)
+Saachi Garg
+
 
 ## License
 
